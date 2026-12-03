@@ -182,6 +182,8 @@
 
 - [MakerDirectory](https://www.makerdirectory.com/) - MakerDirectory 是为了帮助制造商和制造商空间快速找到他们需要的资源并将它们全部归类在一个地方而开发的；这是一个随着时间的推移将会继续增长的项目，增加更多的链接。
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - 英中双语机器人资源索引，可按硬件、组件、软件和仿真等主题查找原始资料。
+
 - [MakerSpaces](https://www.makerspaces.com/) - 提供一些免费的书籍和项目示例。
 
 - [HackSpace杂志](https://hackspace.raspberrypi.org/) - HackSpace杂志是面向喜欢制作事物和想学习的人的新月刊。抓住一些胶带，启动一个微控制器，准备一台3D打印机，并破解你周围的世界。
